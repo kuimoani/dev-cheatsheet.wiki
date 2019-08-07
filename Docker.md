@@ -1,9 +1,32 @@
-### Docker Cheat Sheet
+# Docker Cheat Sheet
 도커에서 자주 쓰이는 명령어들
+
+- 도커는 root 권한이 필요하므로 sudo를 사용하거나 현재 계정을 도커 그룹에 포함하여 사용
+```bash
+$ sudo usermod -aG docker ${USER}
+$ sudo service docker restart
+```
+
+## For images
 
 | Command | Description |
 | :------------ | :------------ |
-| `docker run -it --rm --privileged --pid=host justincormack/nsenter1` | Windows의 Docker machine (Linux on Hyper-V)에 콘솔 연결하기 |
-| `docker info` | 도커 정보 출력하기 |
+| `$ docker search ubuntu` | 도커 이미지 검색하기 |
+| `$ docker pull ubuntu:latest` | 도커 이미지 가져오기 |
+| `$ docker images` | 설치된 도커 이미지 목록 |
 
 
+## For containers
+
+| Command | Description |
+| :------------ | :------------ |
+| `$ docker run -i -t --name hello ubuntu /bin/bash` | 도커 이미지 실행 _-i interactive, -t Pseudo-tty, --name Container name_ |
+| `$ docker ps -a`| 도커 컨테이너 목록 _-a all_ |
+
+
+## Miscellaneous
+
+| Command | Description |
+| :------------ | :------------ |
+| `$ docker run -it --rm --privileged --pid=host justincormack/nsenter1` | Windows의 Docker machine (Linux on Hyper-V)에 콘솔 연결하기 |
+| `$ docker info` | 도커 정보 출력하기 |
