@@ -21,7 +21,7 @@ $ sudo service docker restart
 | Command | Description |
 | :------------ | :------------ |
 | `$ docker ps -a`| 도커 컨테이너 목록<br>_-a all_ |
-| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행<br>_-i interactive, -t Pseudo-tty, --name Container name_ |
+| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행하여 컨테이너 생성<br>_-i interactive, -t Pseudo-tty, --name Container name_ |
 | `$ docker start mycontainername` | 컨테이너 시작 |
 | `$ docker restart mycontainername` | 컨테이너 재시작 |
 | `$ docker attach mycontainername` | 컨테이너에 접속 |
