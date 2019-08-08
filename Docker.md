@@ -32,7 +32,27 @@ $ sudo service docker restart
 | `$ docker rm mycontainername ` | 컨테이너 삭제 |
 
 
+## Dockerfile
+```
+FROM ubuntu:latest
+MAINTAINER kuimoani <kuimoani@gmail.com>
 
+RUN apt-get update
+RUN apt-get install -y nginx
+RUN echo "\ndaemon off;" >> /etc/nginx/nginx.conf
+RUN chown -R www-data:www-data /var/lib/nginx
+
+VOLUME ["/data", "/etc/nginx/site-enabled", "/var/log/nginx"]
+
+WORKDIR /etc/nginx
+
+CMD ["nginx"]
+
+EXPOSE 80
+EXPOSE 443
+```
+- `$ docker build --tag myimage:0.1 .` Dockerfile로 이미지 생성
+- `$ docker run --name mycontainer -d -p 80:80 -v /root/data:/data myimage:0.1` 이미지 실행 _-d background run, -p port mapping (host:guest), -v volumn mapping (host:guest)_
 
 ## Miscellaneous
 
