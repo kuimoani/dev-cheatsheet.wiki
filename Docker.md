@@ -8,11 +8,11 @@ $ sudo service docker restart
 ```
 
 ## For images
-
 | Command | Description |
 | :------------ | :------------ |
 | `$ docker search ubuntu` | 도커 이미지 검색하기 |
-| `$ docker pull ubuntu:latest` | 도커 이미지 가져오기 |
+| `$ docker pull ubuntu:latest` | 도커 이미지 가져오기 (tag 없으면 latest로 가져옴) |
+| `$ docker rmi ubuntu:latest` | 도커 이미지 삭제하기 (tag 없으면 모든 버전 삭제) |
 | `$ docker images` | 설치된 도커 이미지 목록 |
 
 
@@ -20,10 +20,17 @@ $ sudo service docker restart
 
 | Command | Description |
 | :------------ | :------------ |
-| `$ docker ps -a`| 도커 컨테이너 목록 _-a all_ |
-| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행 _-i interactive, -t Pseudo-tty, --name Container name_ |
+| `$ docker ps -a`| 도커 컨테이너 목록<br>_-a all_ |
+| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행<br>_-i interactive, -t Pseudo-tty, --name Container name_ |
 | `$ docker start mycontainername` | 컨테이너 시작 |
-| `$ docker restart hello` | 컨테이너 재시작 |
+| `$ docker restart mycontainername` | 컨테이너 재시작 |
+| `$ docker attach mycontainername` | 컨테이너에 접속 |
+| `$ exit` or Ctrl+D | bash를 종료하고 빠져나오기 (컨테이너 중지) |
+| Ctrl+P -> Ctrl+Q | bash를 종료하지 않고 빠져나오기 (컨테이너 중지 안함) |
+| `$ docker exec mycontainername echo "Hello World"` | 작동중인 컨테이너에 명령 실행 |
+| `$ docker stop mycontainername ` | 컨테이너 중지 |
+| `$ docker rm mycontainername ` | 컨테이너 삭제 |
+
 
 
 
