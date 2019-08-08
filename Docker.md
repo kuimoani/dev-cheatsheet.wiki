@@ -20,8 +20,11 @@ $ sudo service docker restart
 
 | Command | Description |
 | :------------ | :------------ |
-| `$ docker run -i -t --name hello ubuntu /bin/bash` | 도커 이미지 실행 _-i interactive, -t Pseudo-tty, --name Container name_ |
 | `$ docker ps -a`| 도커 컨테이너 목록 _-a all_ |
+| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행 _-i interactive, -t Pseudo-tty, --name Container name_ |
+| `$ docker start mycontainername` | 컨테이너 시작 |
+| `$ docker restart hello` | 컨테이너 재시작 |
+
 
 
 ## Miscellaneous
