@@ -8,7 +8,7 @@
 - host.json 구조: https://docs.microsoft.com/en-us/azure/azure-functions/functions-host-json
 - local.settings.json 구조: https://docs.microsoft.com/en-us/azure/azure-functions/functions-run-local#local-settings-file
 - 사용가능한 Appsetting 모음 (바인딩 종류에 따라 더 있음): https://docs.microsoft.com/en-us/azure/azure-functions/functions-app-settings
-- 지원가능한 Binding 종류: https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-storage-blob
+- 지원가능한 Binding 종류: https://docs.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings#supported-bindings
 
 ## Azure CLI
 > 참고: https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-azure-function-azure-cli
