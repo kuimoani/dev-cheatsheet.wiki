@@ -1,11 +1,13 @@
 # Azure Functions Cheat Sheet
-애저 펑션에서 자주 쓰이는 명령어들
-> 참고: https://docs.microsoft.com/ko-kr/azure/azure-functions/
+애저 펑션 개발시 필요한 자료 및 자주 쓰이는 명령어들 정리
+> 개요: https://docs.microsoft.com/ko-kr/azure/azure-functions/
 
-## 준비물
-- Node.js, .NET Core SDK, Azure Functions Core Tools, Azure CLI 설치 필요
+## Azure Function Local 개발환경
+- VSCode, VS2019, CLI, Maven (언어에 따라 다르지만 일반적으로는 VSCode를 추천합니다.) [참고](https://docs.microsoft.com/en-us/azure/azure-functions/functions-develop-local)
+- 준비물: Node.js, .NET Core SDK, Azure Functions Core Tools, Azure CLI 설치 필요
 
 ## Azure CLI
+> 참고: https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-azure-function-azure-cli
 
 | Command | Description |
 | :------------ | :------------ |
@@ -19,7 +21,7 @@
 | `> func azure functionapp logstream <FunctionAppName>` | Streaming log 수신 (--browser 옵션 추가시 브라우저에서 Live metric stream 열람 가능) |
 
 ## Java & Maven으로 사용하기
-- 참고: https://docs.microsoft.com/ko-kr/azure/azure-functions/functions-create-first-java-maven
+> 참고: https://docs.microsoft.com/ko-kr/azure/azure-functions/functions-create-first-java-maven
 
 | Command | Description |
 | :------------ | :------------ |
