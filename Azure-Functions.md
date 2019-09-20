@@ -15,7 +15,7 @@
 
 | Command | Description |
 | :------------ | :------------ |
-| `> npm install -g azure-functions-core-tools` | Azure Functions Core Tools 설치 |
+| `> npm install -g azure-functions-core-tools` | Azure Functions Core Tools 설치(Linux에서는 apt-get 으로 설치) |
 | `> func init MyFunctionProj` | Func app project를 local에 생성 |
 | `> func new` | Trigger 생성 |
 | `> func host start --build` | local에서 펑션 실행 (--build: C#일 경우 컴파일, JS일 경우 불필요) (2.x에서는 host 생략가능) |
