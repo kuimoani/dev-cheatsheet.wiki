@@ -21,6 +21,8 @@
 
 ## For Helm v2
 
+참고: https://v2.helm.sh/docs/helm/
+
 | Command | Description |
 | :------------ | :------------ |
 | `$ helm init --client-only`| 헬름 클라이언트만 설치 |
