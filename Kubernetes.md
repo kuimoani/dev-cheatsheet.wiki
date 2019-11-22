@@ -34,6 +34,14 @@
 | `$ helm delete [release name]` | 릴리즈 삭제(--purge: 설정값 까지 전부 삭제) |
 
 
+## For AKS
+
+| Command | Description |
+| :------------ | :------------ |
+| `$ az aks get-credentials -g [resource group name] -n [aks name]`| aks 접속권한을 가져와 kubeconfig에 병합 |
+
+
+
 ## Miscellaneous
 
 | Command | Description |
