@@ -1,0 +1,18 @@
+# Git Cheat Sheet
+Git에서 자주 쓰이는 명령어들
+
+참고: https://medium.com/@pks2974/%EC%9E%90%EC%A3%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EA%B8%B0%EC%B4%88-git-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC%ED%95%98%EA%B8%B0-533b3689db81
+
+## For Basic
+| Command | Description |
+| :------------ | :------------ |
+| `$ git init [repo name]` | 로컬 레포지토리 생성하기 |
+| `$ git clone [repo url] .` | 원격 레포지토리를 로컬로 복제하기 |
+
+## For branch
+| Command | Description |
+| :------------ | :------------ |
+| `$ git branch` | 로컬 브랜치 목록 보기(-r:원격 브랜치 보기, -a:로컬/원격 브랜치 보기) |
+| `$ git branch [new branch name]` | 새 브랜치 생성하기 |
+| `$ git checkout [branch name]` | 다른 브랜치 체크아웃하기(-b:새 브랜치 생성 후 체크아웃하기) |
+
