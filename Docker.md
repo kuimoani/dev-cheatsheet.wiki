@@ -21,7 +21,8 @@ $ sudo service docker restart
 | Command | Description |
 | :------------ | :------------ |
 | `$ docker ps -a`| 도커 컨테이너 목록<br>_-a all_ |
-| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행하여 컨테이너 생성<br>_-i interactive, -t Pseudo-tty, --name Container name_ |
+| `$ docker logs mycontainername` | 컨테이너의 최근 로그 보기 |
+| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행하여 컨테이너 생성<br>_-i interactive, -t Pseudo-tty, --name Container name, -p mapping port, -v mapping volume, -e mapping environment_ |
 | `$ docker start mycontainername` | 컨테이너 시작 |
 | `$ docker restart mycontainername` | 컨테이너 재시작 |
 | `$ docker attach mycontainername` | 컨테이너에 접속 |
@@ -30,6 +31,7 @@ $ sudo service docker restart
 | `$ docker exec mycontainername echo "Hello World"` | 작동중인 컨테이너에 명령 실행 |
 | `$ docker stop mycontainername ` | 컨테이너 중지 |
 | `$ docker rm mycontainername ` | 컨테이너 삭제 |
+| `$ docker commit mycontainername newimagename` | 현재 컨테이너를 이미지로 생성 |
 
 
 ## Dockerfile
@@ -60,3 +62,7 @@ EXPOSE 443
 | :------------ | :------------ |
 | `$ docker run -it --rm --privileged --pid=host justincormack/nsenter1` | Windows의 Docker machine (Linux on Hyper-V)에 콘솔 연결하기 |
 | `$ docker info` | 도커 정보 출력하기 |
+| `$ docker exec -it  mycontainername /bin/bash` | 현재 실행중인 컨테이너에 bash 연결하기 |
+| `$ docker run -i -t --name mycontainername -p 8888:8888 -v %cd%/notebooks:/opt/notebooks continuumio/miniconda3 /bin/bash` | Windows prompt에서 %cd%를 사용하여 호스트 디렉토리를 마운트 할 수 있음(리눅스는 pwd 등 사용) |
+
+
