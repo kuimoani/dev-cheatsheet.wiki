@@ -22,7 +22,7 @@ $ sudo service docker restart
 | :------------ | :------------ |
 | `$ docker ps -a`| 도커 컨테이너 목록<br>_-a all_ |
 | `$ docker logs mycontainername` | 컨테이너의 최근 로그 보기 |
-| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행하여 컨테이너 생성<br>_-i interactive, -t Pseudo-tty, --name Container name, -p mapping port, -v mapping volume, -e mapping environment_ |
+| `$ docker run -i -t --name mycontainername ubuntu /bin/bash` | 도커 이미지 실행하여 컨테이너 생성<br>_-i interactive, -t Pseudo-tty, --name Container name, -p mapping port, -v mapping volume, -e mapping environment, -rm auto-remove after it exists the container_ |
 | `$ docker start mycontainername` | 컨테이너 시작 |
 | `$ docker restart mycontainername` | 컨테이너 재시작 |
 | `$ docker attach mycontainername` | 컨테이너에 접속 |
