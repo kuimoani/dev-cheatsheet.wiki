@@ -27,6 +27,15 @@ Git에서 자주 쓰이는 명령어들
 | `$ git branch -d [branch name]` | 브랜치 삭제하기 |
 | `$ git merge [from branch name]` | from branch를 현재 branch로 머지하기 |
 
+## For changes
+| Command | Description |
+| :------------ | :------------ |
+| `$ git status` | 변경된 파일 목록 보기 |
+| `$ git log -2` | 최근 2개의 commit log 보기 |
+| `$ git add .` | 변경된 파일 모두 stage에 저장 |
+| `$ git commit -m "comment"` | stage에 저장된 변경내역을 커밋 |
+
+
 ## For stash
 | Command | Description |
 | :------------ | :------------ |
@@ -54,3 +63,10 @@ Git에서 자주 쓰이는 명령어들
 - ssh private/public key 생성 (Windows/Linux 동일)
   - `$ ssh-keygen` 자동 로그인 하려면 passphrase 에서 Enter 입력
 
+- CRLF 개행문자 차이 해결하기
+  - 참고: https://www.lesstif.com/gitbook/git-crlf-20776404.html
+  - 방법1: autocrlf 사용
+    - Windows: `$ git config --global core.autocrlf true` 저장소에서 가져올때 LF->CRLF 변환, 저장소로 보낼 때 CRLF->LF 변환
+    - Linux: `git config --global core.autocrlf input` LF만 사용
+  - 방법2: .gitattributes 사용
+    - `*        text=auto` 모든 파일을 LF로 사용
