@@ -3,7 +3,14 @@ Git에서 자주 쓰이는 명령어들
 
 참고: https://medium.com/@pks2974/%EC%9E%90%EC%A3%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EA%B8%B0%EC%B4%88-git-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC%ED%95%98%EA%B8%B0-533b3689db81
 
-## For Basic
+## For Config
+| Command | Description |
+| :------------ | :------------ |
+| `$ git config --global --list` | 글로벌 설정값 보기(`$ cat ~/.gitconfig` 또는 `> type %USERPROFILE%\.gitconfig` 와 동일) |
+| `$ git config --global user.name "my name"` | 기본 이름 설정(git 설치 후 필수 설정값) |
+| `$ git config --global user.email "name@myemail.com"` | 기본 이메일 설정(git 설치 후 필수 설정값) |
+
+## For Init
 | Command | Description |
 | :------------ | :------------ |
 | `$ git init [repo name]` | 로컬 레포지토리 생성하기 |
