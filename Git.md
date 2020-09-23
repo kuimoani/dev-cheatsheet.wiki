@@ -7,18 +7,16 @@ Git에서 자주 쓰이는 명령어들
 - GitLab git cheat sheet: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
 
 
-## For Config
+## For Config/Init
 | Command | Description |
 | :------------ | :------------ |
 | `$ git config --global --list` | 글로벌 설정값 보기(`$ cat ~/.gitconfig` 또는 `> type %USERPROFILE%\.gitconfig` 와 동일) |
 | `$ git config --global user.name "my name"` | 기본 이름 설정(git 설치 후 필수 설정값) |
 | `$ git config --global user.email "name@myemail.com"` | 기본 이메일 설정(git 설치 후 필수 설정값) |
-
-## For Init
-| Command | Description |
-| :------------ | :------------ |
 | `$ git init [repo name]` | 로컬 레포지토리 생성하기 |
 | `$ git clone [repo url] .` | 원격 레포지토리를 로컬로 복제하기 |
+| `$ git remote -v` | remote 저장소 보기 |
+| `$ git remote add origin [url]` | origin url 등록하기 |
 
 ## For branch
 | Command | Description |
