@@ -25,7 +25,17 @@ Git에서 자주 쓰이는 명령어들
 | :------------ | :------------ |
 | `$ git branch` | 로컬 브랜치 목록 보기(-r:원격 브랜치 보기, -a:로컬/원격 브랜치 보기) |
 | `$ git branch [new branch name]` | 새 브랜치 생성하기 |
-| `$ git checkout [branch name]` | 다른 브랜치 체크아웃하기(-b:새 브랜치 생성 후 체크아웃하기) |
+| `$ git checkout [branch name]` | 다른 브랜치 체크아웃하기(-b: 체크아웃 전에 새 브랜치 생성) |
+| `$ git branch -d [branch name]` | 브랜치 삭제하기 |
+| `$ git merge [from branch name]` | from branch를 현재 branch로 머지하기 |
+
+## For stash
+| Command | Description |
+| :------------ | :------------ |
+| `$ git stash list` | 현재 stash 목록 보기 |
+| `$ git stash` | 현재의 working dir의 모든 Changes를 stash로 푸쉬하고, 기존 Changes는 사라짐 |
+| `$ git stash pop` | 저장된 stash를 현재의 working dir에 반영하고, stash 삭제 |
+| `$ git stash drop` | stash 삭제 |
 
 ## Miscellaneous
 
