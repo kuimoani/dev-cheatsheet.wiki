@@ -16,3 +16,13 @@ Git에서 자주 쓰이는 명령어들
 | `$ git branch [new branch name]` | 새 브랜치 생성하기 |
 | `$ git checkout [branch name]` | 다른 브랜치 체크아웃하기(-b:새 브랜치 생성 후 체크아웃하기) |
 
+## Miscellaneous
+- bash에 git branch name 출력하기 (아래 코드 추가 후 bash 재실행)
+```bash
+$ vi ~/.bashrc
+## Add below script
+parse_git_branch() {
+	git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/(\1)/'
+}
+export PS1="\u@\h \[\e[32m\]\w \[\e[91m\]\$(parse_git_branch)\[\e[00m\]$ "
+```
