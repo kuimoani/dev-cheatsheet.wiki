@@ -25,7 +25,7 @@ Git에서 자주 쓰이는 명령어들
 | `$ git branch [new branch name]` | 새 브랜치 생성하기 |
 | `$ git checkout [branch name]` | 다른 브랜치 체크아웃하기(-b: 체크아웃 전에 새 브랜치 생성) |
 | `$ git branch -d [branch name]` | 브랜치 삭제하기 |
-| `$ git merge [from branch name]` | from branch를 현재 branch로 머지하기 |
+| `$ git merge [from branch name]` | from branch를 current branch로 머지하기 |
 
 ## For changes
 | Command | Description |
@@ -34,6 +34,21 @@ Git에서 자주 쓰이는 명령어들
 | `$ git log -2` | 최근 2개의 commit log 보기 |
 | `$ git add .` | 변경된 파일 모두 stage에 저장 |
 | `$ git commit -m "comment"` | stage에 저장된 변경내역을 커밋 |
+
+
+## For Sync
+| Command | Description |
+| :------------ | :------------ |
+| `$ git pull origin` | origin에서 최신 변경내역을 가져온 후, 현재 브랜치에 머지 |
+| `$ git push origin [local branch]` | local branch를 remote로 푸시 |
+
+## For Revert
+| Command | Description |
+| :------------ | :------------ |
+| `$ git reset` | working dir의 변경사항은 유지하고 stage를 리셋한다 |
+| `$ git reset --hard` | working dir와 stage의 변경사항을 모두 리셋한다 |
+| `$ git revert [commit sha]` | 해당 커밋의 변경사항을 복구 후 새로운 커밋을 생성한다 |
+| `$ git rebase [branch]` | 현재 브랜치를 리베이스한다 |
 
 
 ## For stash
