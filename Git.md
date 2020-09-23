@@ -40,5 +40,5 @@ Git에서 자주 쓰이는 명령어들
   - `$ cat ~/.ssh/id_rsa.pub` Linux용
 
 - ssh private/public key 생성 (Windows/Linux 동일)
-  - `$ ssh-keygen` 자동 로그인 하려면 passphrase 는 입력하지 말자
+  - `$ ssh-keygen` 자동 로그인 하려면 passphrase 에서 Enter 입력
 
