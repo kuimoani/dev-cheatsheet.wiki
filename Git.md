@@ -83,6 +83,10 @@ Git에서 자주 쓰이는 명령어들
   - 참고: https://www.lesstif.com/gitbook/git-crlf-20776404.html
   - 방법1: autocrlf 사용
     - Windows: `$ git config --global core.autocrlf true` 저장소에서 가져올때 LF->CRLF 변환, 저장소로 보낼 때 CRLF->LF 변환
-    - Linux: `git config --global core.autocrlf input` LF만 사용
+    - Linux: `$ git config --global core.autocrlf input` LF만 사용
   - 방법2: .gitattributes 사용
     - `*        text=auto` 모든 파일을 LF로 사용
+
+- Azure Repos 에서 PAT 로그인을 매 번 입력해야 하는 경우
+  - Windows: git-scm 설치시 Git Credential Manager 설치
+  - Linux: `$ git config --global credential.helper cache`
