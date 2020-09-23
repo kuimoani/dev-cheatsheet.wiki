@@ -26,6 +26,7 @@ Git에서 자주 쓰이는 명령어들
 | `$ git checkout [branch name]` | 다른 브랜치 체크아웃하기(-b: 체크아웃 전에 새 브랜치 생성) |
 | `$ git branch -d [branch name]` | 브랜치 삭제하기 |
 | `$ git merge [from branch name]` | from branch를 current branch로 머지하기 |
+| `$ git branch -m [new branch name]` | 현재 브랜치를 새 브랜치 이름으로 변경 |
 
 ## For changes
 | Command | Description |
