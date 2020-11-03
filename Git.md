@@ -95,4 +95,4 @@ Git에서 자주 쓰이는 명령어들
 
 - Azure Repos 에서 PAT 로그인을 매 번 입력해야 하는 경우
   - Windows: git-scm 설치시 Git Credential Manager 설치
-  - Linux: `$ git config --global credential.helper cache`
+  - Linux: `$ git config --global credential.helper store`
