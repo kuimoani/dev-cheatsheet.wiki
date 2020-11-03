@@ -13,6 +13,7 @@ Git에서 자주 쓰이는 명령어들
 | `$ git config --global --list` | 글로벌 설정값 보기(`$ cat ~/.gitconfig` 또는 `> type %USERPROFILE%\.gitconfig` 와 동일) |
 | `$ git config --global user.name "my name"` | 기본 이름 설정(git 설치 후 필수 설정값) |
 | `$ git config --global user.email "name@myemail.com"` | 기본 이메일 설정(git 설치 후 필수 설정값) |
+| `$ git config --global credential.helper store` | git credential 정보를 ~/git-credentials에 저장(Windows는 manager 사용) |
 | `$ git init [repo name]` | 로컬 레포지토리 생성하기 |
 | `$ git clone [repo url] .` | 원격 레포지토리를 로컬로 복제하기 |
 | `$ git remote -v` | remote 저장소 보기 |
@@ -49,7 +50,12 @@ Git에서 자주 쓰이는 명령어들
 | `$ git reset` | working dir의 변경사항은 유지하고 stage를 리셋한다 |
 | `$ git reset --hard` | working dir와 stage의 변경사항을 모두 리셋한다 |
 | `$ git revert [commit sha]` | 해당 커밋의 변경사항을 복구 후 새로운 커밋을 생성한다 |
-| `$ git rebase [branch]` | 현재 브랜치를 리베이스한다 |
+
+## For Rebase
+| `$ git rebase [from branch]` | from branch를 기준으로 현재 브랜치를 리베이스한다 |
+| `$ git rebase --continue` | 리베이스 커밋 |
+| `$ git rebase --skip` | 리베이스 스킵 |
+| `$ git rebase --abort` | 리베이스 취소 |
 
 
 ## For stash
