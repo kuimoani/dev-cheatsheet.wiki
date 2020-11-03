@@ -65,4 +65,12 @@ EXPOSE 443
 | `$ docker exec -it  mycontainername /bin/bash` | 현재 실행중인 컨테이너에 bash 연결하기 |
 | `$ docker run -i -t --name mycontainername -p 8888:8888 -v %cd%/notebooks:/opt/notebooks continuumio/miniconda3 /bin/bash` | Windows prompt에서 %cd%를 사용하여 호스트 디렉토리를 마운트 할 수 있음(리눅스는 pwd 등 사용) |
 
+## TIp & Troubleshooting
+- cpu 또는 vmmem 메모리 소모량이 증가하여 host pc가 버벅일 경우
+  - [WSL 2 consumes massive amounts of RAM and doesn't return it](https://github.com/microsoft/WSL/issues/4166)
+  - %USERPROFILE%\.wslconfig 를 편집하여 memory나 process 수를 제한
+- wsl 또는 docker 이미지로 인해 C드라이브가 부족할 경우
+  - wsl distro를 모두 export하고 shutdown 한 후
+  - D드라이브에 복사 한 후 import, 재시작
+- export된 docker 컨테이너를 wsl의 distro로 import하여 사용 가능
 
