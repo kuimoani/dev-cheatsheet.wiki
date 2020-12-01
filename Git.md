@@ -52,6 +52,8 @@ Git에서 자주 쓰이는 명령어들
 | `$ git revert [commit sha]` | 해당 커밋의 변경사항을 복구 후 새로운 커밋을 생성한다 |
 
 ## For Rebase
+| Command | Description |
+| :------------ | :------------ |
 | `$ git rebase [from branch]` | from branch를 기준으로 현재 브랜치를 리베이스한다 |
 | `$ git rebase --continue` | 리베이스 커밋 |
 | `$ git rebase --skip` | 리베이스 스킵 |
