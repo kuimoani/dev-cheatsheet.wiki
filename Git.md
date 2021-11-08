@@ -87,6 +87,10 @@ Git에서 자주 쓰이는 명령어들
 - ssh private/public key 생성 (Windows/Linux 동일)
   - `$ ssh-keygen` 자동 로그인 하려면 passphrase 에서 Enter 입력
 
+- ssh key를 windows와 wsl에서 함께 사용하기
+  - 참고: https://devblogs.microsoft.com/commandline/sharing-ssh-keys-between-windows-and-wsl-2/
+  - symbolic link 방법 등등 해봤으나 권한 문제로 불가함
+
 - CRLF 개행문자 차이 해결하기
   - 참고: https://www.lesstif.com/gitbook/git-crlf-20776404.html
   - 방법1: autocrlf 사용
