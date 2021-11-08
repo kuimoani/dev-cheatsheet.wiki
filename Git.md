@@ -5,6 +5,7 @@ Git에서 자주 쓰이는 명령어들
 - GitHub git cheat sheet: https://education.github.com/git-cheat-sheet-education.pdf
 - GitHub git cheat sheet: https://training.github.com/downloads/github-git-cheat-sheet/
 - GitLab git cheat sheet: https://about.gitlab.com/images/press/git-cheat-sheet.pdf
+- Git graph를 보면서 공부하기: https://git-school.github.io/visualizing-git/
 
 
 ## For Config/Init
