@@ -91,6 +91,8 @@ Git에서 자주 쓰이는 명령어들
 - ssh key를 windows와 wsl에서 함께 사용하기
   - 참고: https://devblogs.microsoft.com/commandline/sharing-ssh-keys-between-windows-and-wsl-2/
   - symbolic link 방법 등등 해봤으나 권한 문제로 불가함(가능하다는 글도 있으나 곧 보안패치로 막히는 등 정상적인 방법은 아님, .ssh 폴더를 복사하거나 sshconfig의 IdentityFile 경로를 windows의 경로로 바꾸는 방식이 가장 안전할 듯)
+  - Git Windows 에서 git credential manager 를 사용하는 방법이 더 편리하고 안전함
+    - `wsl$ git config --global credential.helper "/mnt/c/Program\ Files/Git/mingw64/bin/git-credential-manager-core.exe"`
 
 - CRLF 개행문자 차이 해결하기
   - 참고: https://www.lesstif.com/gitbook/git-crlf-20776404.html
