@@ -12,5 +12,16 @@ PDF는 <http://www.lemis.com/grog/Documentation/Lions/book.pdf> 에서 무료로
 
 > 이후에는 리누스 토발즈가 읽고 인생의 전환점이 되었다는 전설의 책 "[Operating Systems : Design and Implementation](https://csc-knu.github.io/sys-prog/books/Andrew%20S.%20Tanenbaum%20-%20Operating%20Systems.%20Design%20and%20Implementation.pdf)" (설명만 약 630페이지..) 에 도전을...
 
+## Preface
+J. Lions 교수가 1977년에 남긴 머리말인데, 당시에 Unix의 소스코드 라이센스 문제로 이 책이 학생들에게 공개되지 못했던 문제에 대한 고찰이 담겨 있는 듯 했다.
+또한 1975년의 UNIX level 6의 소스코드 기반이고 이것을 PDP-11 이라는 16비트 미니컴퓨터(!?)에서 실습했다고 한다.
+
+| ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Pdp-11-40.jpg/250px-Pdp-11-40.jpg) | 
+|:--:| 
+| [70년대의 미니컴퓨터 PDP-11](https://ko.wikipedia.org/wiki/PDP-11) |
+
+
+
+
 
 
